@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "DiffPS: spectrally consistent wind-speed downscaling"
+type: software
+version: 0.1.0
+date-released: 2026-12-04
+authors:
+  - family-names: "Li"
+    given-names: "Jinxu"
+  - family-names: "Tan"
+    given-names: "Ling"
+  - family-names: "Zhang"
+    given-names: "Yujie"
+license: GPL-3.0-or-later
+preferred-citation:
+  type: article
+  title: "A Frequency-Modulated Diffusion Model for Spectrally Consistent Wind Speed Downscaling"
+  authors:
+    - family-names: "Li"
+      given-names: "Jinxu"
+    - family-names: "Tan"
+      given-names: "Ling"
+    - family-names: "Zhang"
+      given-names: "Yujie"

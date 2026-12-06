@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffps"
+version = "0.1.0"
+description = "Spectrally consistent residual diffusion for wind-speed downscaling"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy==1.23.4",
+  "scipy==1.10.1",
+  "tensorflow==2.12.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
