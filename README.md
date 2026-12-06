@@ -74,8 +74,7 @@ The precise inclusion and exclusion boundary is recorded in
 
 ## License and third-party material
 
-The code in this repository is proposed for release under the GNU General
-Public License, version 3 or (at your option) any later version
+The code in this repository is released under the GNU General Public License, version 3 or (at your option) any later version
 (`GPL-3.0-or-later`). Redistribution of covered modified versions must follow
 the GPL source and licensing conditions. The GPL does not prevent reading,
 running, private modification, or independent reimplementation of the method.
